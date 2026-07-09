@@ -1,0 +1,10 @@
+{
+  "name": "dont-panic",
+  "description": "Don't-panic mode — swaps Claude Code's spinner words (Cascading…, Metamorphing…) for Hitchhiker's Guide to the Galaxy ones (Don't panic…, Consulting the Guide…, Counting to 42…).",
+  "version": "1.0.0",
+  "author": {
+    "name": "Basil Joy"
+  },
+  "homepage": "https://github.com/BasilSkyWalk/dont-panic-mode",
+  "keywords": ["spinner", "hitchhikers-guide", "hhgttg", "douglas-adams", "fun", "42"]
+}

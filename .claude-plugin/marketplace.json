@@ -1,0 +1,13 @@
+{
+  "name": "dont-panic-mode",
+  "owner": {
+    "name": "Basil Joy"
+  },
+  "plugins": [
+    {
+      "name": "dont-panic",
+      "source": "./",
+      "description": "Hitchhiker's Guide to the Galaxy spinner words for Claude Code. Don't panic…"
+    }
+  ]
+}
